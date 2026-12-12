@@ -5,6 +5,7 @@ public class PlayerControler : MonoBehaviour
 {
     [Header("Stats")]
 
+    public bool canMove = true;
     public float spd;
     public float runningSpd;
     private float baseSpd;
@@ -29,11 +30,17 @@ public class PlayerControler : MonoBehaviour
         float xSpd = Input.GetAxisRaw("Horizontal");
         float ySpd = Input.GetAxisRaw("Vertical");
 
+        if (!canMove)
+        {
+            xSpd = 0;
+            ySpd = 0;
+        }
+
         rb.linearVelocity = new Vector2(xSpd * spd, ySpd * spd);
 
         //Correr
 
-        if(Input.GetKey(KeyCode.LeftShift) && stamina > 0 && canRun)
+        if(Input.GetKey(KeyCode.LeftShift) && stamina > 0 && canRun && canMove)
         {
             isRunning = true;
             spd = runningSpd;
