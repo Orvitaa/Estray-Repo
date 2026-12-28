@@ -1,0 +1,1208 @@
+fileFormatVersion: 2
+guid: 7b0fa75d54252774d98eeb4abdd1a3a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1608603224475924626
+    second: Calle3-Sheet_0
+  - first:
+      213: 2381636830145626338
+    second: Calle3-Sheet_1
+  - first:
+      213: -3381043797503892391
+    second: Calle3-Sheet_2
+  - first:
+      213: -953775698452039286
+    second: Calle3-Sheet_3
+  - first:
+      213: -3965546475332085030
+    second: Calle3-Sheet_4
+  - first:
+      213: 2656442258015044142
+    second: Calle3-Sheet_5
+  - first:
+      213: -2589729319703279031
+    second: Calle3-Sheet_6
+  - first:
+      213: 8794086775565862964
+    second: Calle3-Sheet_7
+  - first:
+      213: 601454332386162172
+    second: Calle3-Sheet_8
+  - first:
+      213: -6267348598308300293
+    second: Calle3-Sheet_9
+  - first:
+      213: 4159282063306876801
+    second: Calle3-Sheet_10
+  - first:
+      213: 4451500884282600927
+    second: Calle3-Sheet_11
+  - first:
+      213: -954621330446091025
+    second: Calle3-Sheet_12
+  - first:
+      213: -3829830842597209570
+    second: Calle3-Sheet_13
+  - first:
+      213: 1032029242518678990
+    second: Calle3-Sheet_14
+  - first:
+      213: 3009598560807011477
+    second: Calle3-Sheet_15
+  - first:
+      213: -7318376297242478287
+    second: Calle3-Sheet_16
+  - first:
+      213: -4867122707634416788
+    second: Calle3-Sheet_17
+  - first:
+      213: -1505680957232056470
+    second: Calle3-Sheet_18
+  - first:
+      213: 16979072970323569
+    second: Calle3-Sheet_19
+  - first:
+      213: 7172758240535889507
+    second: Calle3-Sheet_20
+  - first:
+      213: -7706550730002667899
+    second: Calle3-Sheet_21
+  - first:
+      213: -1597627013168902700
+    second: Calle3-Sheet_22
+  - first:
+      213: -7390877815220288356
+    second: Calle3-Sheet_23
+  - first:
+      213: 3992344704223074166
+    second: Calle3-Sheet_24
+  - first:
+      213: 591470095132087611
+    second: Calle3-Sheet_25
+  - first:
+      213: 2536844453621994874
+    second: Calle3-Sheet_26
+  - first:
+      213: -3468643519202781078
+    second: Calle3-Sheet_27
+  - first:
+      213: 2535200759052825426
+    second: Calle3-Sheet_28
+  - first:
+      213: -7968057148538766917
+    second: Calle3-Sheet_29
+  - first:
+      213: -9069054823971721665
+    second: Calle3-Sheet_30
+  - first:
+      213: 9049901011614764301
+    second: Calle3-Sheet_31
+  - first:
+      213: 7827328658141020980
+    second: Calle3-Sheet_32
+  - first:
+      213: -5827974000407057697
+    second: Calle3-Sheet_33
+  - first:
+      213: 1027332122795394112
+    second: Calle3-Sheet_34
+  - first:
+      213: 3350337878709504584
+    second: Calle3-Sheet_35
+  - first:
+      213: 8111996524473427349
+    second: Calle3-Sheet_36
+  - first:
+      213: -7020190191186194250
+    second: Calle3-Sheet_37
+  - first:
+      213: -1282349618261775099
+    second: Calle3-Sheet_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Calle3-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4320
+        width: 640
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2987f632c18e25610800000000000000
+      internalID: 1608603224475924626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3744
+        width: 640
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e041dc14164d0120800000000000000
+      internalID: 2381636830145626338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 3432
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9542eb7649e1411d0800000000000000
+      internalID: -3381043797503892391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 3424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89bd5a3e0283c2f0800000000000000
+      internalID: -953775698452039286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 3404
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada5785bd7c87f8c0800000000000000
+      internalID: -3965546475332085030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 3452
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22c253c8249dd420800000000000000
+      internalID: 2656442258015044142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 3410
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a0caa97ee6f0cd0800000000000000
+      internalID: -2589729319703279031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2983
+        width: 128
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438409d445fda0a70800000000000000
+      internalID: 8794086775565862964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 2987
+        width: 70
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf53f76578bc85800800000000000000
+      internalID: 601454332386162172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 2986
+        width: 126
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf99a4ad7a7e509a0800000000000000
+      internalID: -6267348598308300293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2992
+        width: 87
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1876f00fffcb8b930800000000000000
+      internalID: 4159282063306876801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2993
+        width: 87
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd600d1878e6cd30800000000000000
+      internalID: 4451500884282600927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2568
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecffbf25f080c2f0800000000000000
+      internalID: -954621330446091025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2570
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a8825d325b9dac0800000000000000
+      internalID: -3829830842597209570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2564
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd242ec021825e00800000000000000
+      internalID: 1032029242518678990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 2568
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594cd6d02fd34c920800000000000000
+      internalID: 3009598560807011477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2569
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13939363887ef6a90800000000000000
+      internalID: -7318376297242478287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 2570
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63963d3fa1847cb0800000000000000
+      internalID: -4867122707634416788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 2572
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67fc17952fba1be0800000000000000
+      internalID: -1505680957232056470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 2570
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176f20d70625c3000800000000000000
+      internalID: 16979072970323569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2283
+        width: 640
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366c5eaed91ca8360800000000000000
+      internalID: 7172758240535889507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 640
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586e9ae21f4dc0590800000000000000
+      internalID: -7706550730002667899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1800
+        width: 640
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddcf7432b614d9e0800000000000000
+      internalID: -1597627013168902700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1119
+        width: 640
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94ca7d19c35e6990800000000000000
+      internalID: -7390877815220288356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 332
+        width: 640
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677d02c2b58a76730800000000000000
+      internalID: 3992344704223074166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 719
+        width: 206
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e6f9000be342280800000000000000
+      internalID: -9069054823971721665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 646
+        width: 99
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d0fb98505b79d70800000000000000
+      internalID: 9049901011614764301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 474
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4330bb091f140ac60800000000000000
+      internalID: 7827328658141020980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 640
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d26adf0dd243ee0800000000000000
+      internalID: -1282349618261775099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3936
+        width: 640
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc8ba793dcfbc2408070b3975e22511
+      internalID: 1515750791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 3437
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6bc948549d115f459ce87fca11cacf3
+      internalID: -1510793611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 3449
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5953e68b860f4d4b9850d1e0ab923b1
+      internalID: 254457523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 3448
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de3db2f9974fd0408469adf2b510f19
+      internalID: -308662214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 3423
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67277111f7e742945adf1ab00e2c4628
+      internalID: 1330411880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 3444
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb5a6a81cccd8b408b184b0df0293ae
+      internalID: -1213638497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 3440
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cacc2e218c3d25a41ae5be198ee056e9
+      internalID: -2012064791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 3466
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9004ecbdca36c974fa1335b8151648f1
+      internalID: -1247787533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 3488
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836c16a8e7dc4004789ad8994f604641
+      internalID: 1382259361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 3476
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c799845a345b4342875a6dd11471e1a
+      internalID: 1596190706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 3474
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc933db9501e6904f8481af2e7d4dbcb
+      internalID: -58764905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 616
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce12c6f85d4f4c04c9672e0d4bd492b2
+      internalID: 591470095132087611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle3-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 495
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb9339cc7d0aa044bdcb677e3567431
+      internalID: 2536844453621994874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 928c71101d6986e488c0f36adfefd046
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Calle3-Sheet_0: 1608603224475924626
+      Calle3-Sheet_1: 2381636830145626338
+      Calle3-Sheet_10: 4159282063306876801
+      Calle3-Sheet_11: 4451500884282600927
+      Calle3-Sheet_12: -954621330446091025
+      Calle3-Sheet_13: -3829830842597209570
+      Calle3-Sheet_14: 1032029242518678990
+      Calle3-Sheet_15: 3009598560807011477
+      Calle3-Sheet_16: -7318376297242478287
+      Calle3-Sheet_17: -4867122707634416788
+      Calle3-Sheet_18: -1505680957232056470
+      Calle3-Sheet_19: 16979072970323569
+      Calle3-Sheet_2: -3381043797503892391
+      Calle3-Sheet_20: 7172758240535889507
+      Calle3-Sheet_21: -7706550730002667899
+      Calle3-Sheet_22: -1597627013168902700
+      Calle3-Sheet_23: -7390877815220288356
+      Calle3-Sheet_24: 3992344704223074166
+      Calle3-Sheet_25: 591470095132087611
+      Calle3-Sheet_26: 2536844453621994874
+      Calle3-Sheet_27: -3468643519202781078
+      Calle3-Sheet_28: 2535200759052825426
+      Calle3-Sheet_29: -7968057148538766917
+      Calle3-Sheet_3: -953775698452039286
+      Calle3-Sheet_30: -9069054823971721665
+      Calle3-Sheet_31: 9049901011614764301
+      Calle3-Sheet_32: 7827328658141020980
+      Calle3-Sheet_33: -5827974000407057697
+      Calle3-Sheet_34: 1027332122795394112
+      Calle3-Sheet_35: 3350337878709504584
+      Calle3-Sheet_36: 8111996524473427349
+      Calle3-Sheet_37: -7020190191186194250
+      Calle3-Sheet_38: -1282349618261775099
+      Calle3-Sheet_39: 1515750791
+      Calle3-Sheet_4: -3965546475332085030
+      Calle3-Sheet_40: -1510793611
+      Calle3-Sheet_41: 254457523
+      Calle3-Sheet_42: -308662214
+      Calle3-Sheet_43: 1330411880
+      Calle3-Sheet_44: -1213638497
+      Calle3-Sheet_45: -2012064791
+      Calle3-Sheet_46: -1247787533
+      Calle3-Sheet_47: 1382259361
+      Calle3-Sheet_48: 1596190706
+      Calle3-Sheet_49: -58764905
+      Calle3-Sheet_5: 2656442258015044142
+      Calle3-Sheet_6: -2589729319703279031
+      Calle3-Sheet_7: 8794086775565862964
+      Calle3-Sheet_8: 601454332386162172
+      Calle3-Sheet_9: -6267348598308300293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
