@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using UnityEngine.UI;
+using UnityEngine.Playables;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -12,10 +13,16 @@ public class DialogueManager : MonoBehaviour
     public string[] dialogueLines;
     public float dialogueSpd;
 
+    [HideInInspector] public PlayableDirector dir;
+
+    public float[] waitTimes;
+
     private int index;
     public bool isOn;
     public bool autoTrigger;
     public bool stopPlayerMovement;
+
+    
 
     private void Awake()
     {
@@ -57,6 +64,13 @@ public class DialogueManager : MonoBehaviour
     public void StartDialogue()
     {
         isOn = true;
+        if (!autoTrigger)
+        {
+            if (dir != null)
+            {
+                dir.Pause();
+            }
+        }
         panel.enabled = true;
         index = 0;
         StartCoroutine(TypeLine());
@@ -72,12 +86,34 @@ public class DialogueManager : MonoBehaviour
         foreach (char c in dialogueLines[index].ToCharArray())
         {
             text.text += c;
-            yield return new WaitForSeconds(dialogueSpd);
+            if (".!?".Contains(c)) {
+                yield return new WaitForSeconds(0.5f);
+            }
+            else if (",;".Contains(c))
+            {
+                yield return new WaitForSeconds(0.25f);
+            }
+            else
+            {
+                yield return new WaitForSeconds(dialogueSpd);
+            }
         }
 
         if(autoTrigger)
         {
-            yield return new WaitForSeconds(3);
+            if (index >= 0 && index < waitTimes.Length) {
+                    if (waitTimes[index] != 0)
+                    {
+                        yield return new WaitForSeconds(waitTimes[index]);
+                    }
+                    else
+                    {
+                        yield return new WaitForSeconds(3);
+                    }
+            } else
+            {
+                yield return new WaitForSeconds(3);
+            }
             NextLine();
         }
     }
@@ -92,6 +128,10 @@ public class DialogueManager : MonoBehaviour
         }
         else
         {
+            if (dir != null)
+            {
+                dir.Resume();
+            }
             isOn = false;
             text.text = string.Empty;
             panel.enabled = false;

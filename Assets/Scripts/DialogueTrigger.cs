@@ -5,6 +5,7 @@ public class DialogueTrigger : MonoBehaviour
     [Header("Dialogue")]
     public string[] dialogueLines;
     public float dialogueSpd = 0.02f;
+    public float[] waitTimes;
 
     [Header("Type")]
     public bool autoTrigger;
@@ -18,6 +19,7 @@ public class DialogueTrigger : MonoBehaviour
             DialogueManager.Instance.dialogueLines = dialogueLines;
             DialogueManager.Instance.dialogueSpd = dialogueSpd;
             DialogueManager.Instance.autoTrigger = autoTrigger;
+            DialogueManager.Instance.waitTimes = waitTimes;
             DialogueManager.Instance.stopPlayerMovement = stopPlayerMovement;
             DialogueManager.Instance.StartDialogue();
         }
